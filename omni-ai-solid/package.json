@@ -1,0 +1,16 @@
+{
+  "name": "omni-ai-solid",
+  "version": "1.0.0",
+  "description": "Refatoração SOLID da plataforma OmniAI",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "ts-node src/index.ts",
+    "dev": "ts-node src/index.ts"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5",
+    "ts-node": "^10.9.2",
+    "@types/node": "^20.12.7"
+  }
+}
